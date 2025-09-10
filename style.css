@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    background-color: #4a4e69;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+}
+
+#loginForm {
+    height: 400px;
+    width: 300px;
+    background-color: #9a8c98;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    border-radius: 1rem;
+    flex-direction: column;
+}
+
+#loginForm h2 {
+    margin-top: 30px;
+    text-shadow:0 0 3px rgb(171, 157, 157);
+}
+
+#button {
+    flex-direction: column;
+    margin-top: 30px;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 1rem;
+    cursor: pointer;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 60%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 1rem;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color:#696b76;
+    color: white;
+}
+
+input:hover {
+    background-color:#f2e9e4;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 5px #696b76 ;
+}
+
+.remember {
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.forgot {
+  font-size: 0.85rem;
+  color:#22223b;
+  text-decoration: underline;
+  cursor: pointer;
+}
